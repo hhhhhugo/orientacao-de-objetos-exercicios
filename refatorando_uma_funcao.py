@@ -17,4 +17,3 @@ musica1.artista= 'Jeff Chen'
 musica1.duracao= 100 
 
 print(vars(musica1))
-    
